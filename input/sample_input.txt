@@ -1,0 +1,9 @@
+# CPU Scheduler Sample Input
+# Format: PID  ArrivalTime  BurstTime  Priority
+# (Lines starting with # are ignored — remove # for actual use)
+# Uncomment below or replace with your own data:
+1  0  8  3
+2  1  4  1
+3  2  9  4
+4  3  5  2
+5  4  2  5
